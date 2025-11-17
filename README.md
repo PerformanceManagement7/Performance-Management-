@@ -92,10 +92,9 @@ Steps:
 - Generate and export final performance score reports
 
 ---
-
 ## 👤 Document Author
-**أمال محمد فهمي عواد**
-**حسام محمود مصطفى محمود**
+**أمال محمد فهمي عواد**<br>
+**حسام محمود مصطفى محمود**<br>
 **مروان احمد عواد بيومي**
 
 ---
